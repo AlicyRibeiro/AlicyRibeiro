@@ -48,6 +48,28 @@ I enjoy understanding how systems work beneath the abstractions and turning that
   <img src="https://img.shields.io/badge/Raspberry%20Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
 </p>
 
+---
+
+## 📫 Let's Connect
+
+<p align="left">
+  <a href="mailto:ana.ribeiroalicy@gmail.com">
+    <img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://www.linkedin.com/in/ana-a-r-santos/">
+    <img src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="https://github.com/AlicyRibeiro">
+    <img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+
+  <a href="https://instagram.com/ana.a.ribeiro">
+    <img src="https://img.shields.io/badge/Instagram-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
 
 ---
 
@@ -111,28 +133,6 @@ I'm constantly improving my skills through university projects and personal stud
 -  Computer Architecture & Operating Systems
 -  Embedded Communication Protocols (UART, SPI, I²C)
 
----
-
-
-## 📫 Let's Connect
-
-<p align="left">
-  <a href="mailto:ana.ribeiroalicy@gmail.com">
-    <img src="https://img.shields.io/badge/Email-8b5cf6?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
-
-  <a href="https://www.linkedin.com/in/ana-a-r-santos/">
-    <img src="https://img.shields.io/badge/LinkedIn-8b5cf6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/AlicyRibeiro">
-    <img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="https://instagram.com/ana.a.ribeiro">
-    <img src="https://img.shields.io/badge/Instagram-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
-</p>
 
 ---
 
