@@ -140,12 +140,7 @@ I'm constantly improving my skills through university projects and personal stud
 ## 📊 GitHub Activity
 
 <p align="center">
-  <a href="https://github.com/AlicyRibeiro">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=AlicyRibeiro&show_icons=true&hide_border=true&bg_color=0d1117&title_color=c4b5fd&text_color=c9d1d9&icon_color=8b5cf6&ring_color=a78bfa&include_all_commits=true&count_private=true"
-      height="180"
-      alt="GitHub Stats"
-    />
+
   </a>
   <a href="https://github.com/AlicyRibeiro">
     <img
@@ -157,15 +152,17 @@ I'm constantly improving my skills through university projects and personal stud
 </p>
 
 
+
 ## 📈 Activity Graph
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=AlicyRibeiro&theme=tokyo-night"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=AlicyRibeiro&bg_color=0d1117&color=c4b5fd&title_color=c4b5fd&line=8b5cf6&point=ddd6fe&area=true&area_color=8b5cf6&hide_border=true"
     width="100%"
     alt="GitHub Activity Graph"
   />
 </p>
+
 
 ---
 
