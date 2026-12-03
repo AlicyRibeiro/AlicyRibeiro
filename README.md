@@ -64,10 +64,6 @@ I enjoy understanding how systems work beneath the abstractions and turning that
   <a href="https://github.com/AlicyRibeiro">
     <img src="https://img.shields.io/badge/GitHub-8b5cf6?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-
-  <a href="https://instagram.com/ana.a.ribeiro">
-    <img src="https://img.shields.io/badge/Instagram-8b5cf6?style=for-the-badge&logo=instagram&logoColor=white"/>
-  </a>
 </p>
 
 
